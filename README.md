@@ -7,6 +7,20 @@ Bu doküman, projenin başlangıcından itibaren alınan teknik kararları, uygu
 
 ---
 
+## English summary
+
+**Ridesharing SuperApp** is a shared-ride platform for Türkiye that brings four verticals into one app: passenger rides between and within cities, pet transport, cargo and parcel transport, and food delivery.
+
+- **Mobile app:** Flutter with Riverpod, GoRouter, Dio and OpenStreetMap maps (`flutter_map`)
+- **Backend:** NestJS 10 with Prisma and PostgreSQL, JWT authentication, rate limiting and Swagger docs
+- **Real time:** Socket.io messaging between drivers and passengers
+- **Trust and safety:** identity, driving licence, vehicle registration and criminal-record document verification, plus QR code and PNR boarding checks
+- **Infrastructure:** Docker Compose with PostgreSQL, Redis, OSRM routing and Adminer
+
+Built solo with AI coding agents. The detailed documentation below is in Turkish.
+
+---
+
 ## 🎯 Vizyon ve Amaç
 
 Bu proje, Türkiye genelinde parçalı ve güvensiz olan ulaşım/taşımacılık çözümlerini tek bir "SuperApp" çatısı altında toplamayı hedefler. Sadece insan taşımacılığı değil, dört ana dikeyde hizmet verir:
